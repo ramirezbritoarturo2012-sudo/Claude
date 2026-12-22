@@ -209,7 +209,7 @@ L("Fondos indexados","Comprar todo el mercado a bajo coste ha ganado a la mayor�
 "Dos personas invierten lo mismo. Una pasa horas eligiendo fondos de moda. La otra compra cada mes un indexado global y lo olvida. La estadística favorece a la segunda.",
 "Busca un fondo indexado global disponible en tu país y anota su comisión anual.",
 ["En 15 años, ¿qué parte de los fondos activos de grandes empresas de EE. UU. quedó por debajo de su índice?","Alrededor del 90 %","Alrededor del 50 %","Alrededor del 10 %","Los datos SPIVA muestran cerca de nueve de cada diez."],
-"spiva bogle",["Fondo indexado y ETF: diferencias","Qué índice elegir","Críticas razonables a la indexación"]),
+"spiva spiva25 bogle",["Fondo indexado y ETF: diferencias","Qué índice elegir","Críticas razonables a la indexación"]),
 L("Las comisiones se comen tu futuro","Un 1 % anual parece poco. En treinta años puede llevarse una parte enorme.",
 ["La comisión se cobra cada año sobre todo tu dinero, ganes o pierdas. Además pierdes lo que ese dinero habría generado.","La SEC pone este ejemplo: 100.000 dólares al 4 % durante veinte años llegan a unos 208.000 con una comisión del 0,25 %. Con el 0,50 % acabas con unos 10.000 menos.","De todas las variables de una inversión, el coste es de las pocas que conoces por adelantado."],
 "10.000 durante 30 años con un 7 % antes de comisiones. Con un coste del 0,2 % acabas con unos 72.000. Con el 1,5 %, unos 49.800. La diferencia es más del doble de lo que pusiste.",

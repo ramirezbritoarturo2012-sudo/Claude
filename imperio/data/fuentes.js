@@ -2,6 +2,7 @@
 const FUENTES = {
   // Inversión y mercados
   spiva: { t: "SPIVA: fondos activos frente a su índice (datos hasta 2024, vía Ritholtz)", u: "https://ritholtz.com/2025/05/the-data-on-active-large-cap-underperformance", k: "estudio" },
+  spiva25: { t: "S&P Dow Jones Indices: SPIVA de Estados Unidos, cierre de 2025", u: "https://www.spglobal.com/spdji/en/spiva/article/spiva-us-year-end-2025/", k: "estudio" },
   damodaran: { t: "Aswath Damodaran (NYU Stern): rentabilidad de acciones, bonos y letras desde 1928", u: "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html", k: "estudio" },
   awocs: { t: "A Wealth of Common Sense: rentabilidades históricas, con datos de Damodaran", u: "https://awealthofcommonsense.com/?p=60171", k: "prensa" },
   bessembinder: { t: "Bessembinder (2018), Do stocks outperform Treasury bills?, Journal of Financial Economics", u: "https://wpcarey.asu.edu/department-finance/faculty-research/do-stocks-outperform-treasury-bills", k: "estudio" },
