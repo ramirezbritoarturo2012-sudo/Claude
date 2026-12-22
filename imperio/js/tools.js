@@ -67,7 +67,7 @@ const TOOLS = [
 ];
 
 /* Gráfico de líneas: se dibuja al ancho real, con cruz y etiqueta al pasar el dedo o el ratón */
-function grafico(el, series, xNombre, xs) {
+function grafico(el, series, xNombre, xs, fmt = dinero) {
   const W = el.clientWidth, H = Math.min(300, Math.max(210, W * 0.42)), M = { t: 14, r: 12, b: 28, l: 12 };
   if (!W) return;
   const n = Math.max(...series.map(s => s.p.length)), todos = series.flatMap(s => s.p), max = Math.max(...todos, 1), min = Math.min(0, ...todos);
@@ -85,11 +85,11 @@ function grafico(el, series, xNombre, xs) {
   const mueve = e => {
     const r = svg.getBoundingClientRect(), i = Math.max(0, Math.min(n - 1, Math.round((e.clientX - r.left - M.l) / (W - M.l - M.r) * (n - 1))));
     cruz.removeAttribute("hidden"); tip.hidden = false; cruz.setAttribute("x1", X(i)); cruz.setAttribute("x2", X(i));
-    tip.innerHTML = `<b>${esc(nom(i))}</b>${series.map((s, k) => `<span><i class="s${k}"></i>${esc(s.n)}: ${dinero(s.p[i] ?? s.p.at(-1))}</span>`).join("")}`;
+    tip.innerHTML = `<b>${esc(nom(i))}</b>${series.map((s, k) => `<span><i class="s${k}"></i>${esc(s.n)}: ${fmt(s.p[i] ?? s.p.at(-1))}</span>`).join("")}`;
     tip.style.left = Math.max(0, Math.min(W - tip.offsetWidth, X(i) + (X(i) > W / 2 ? -tip.offsetWidth - 10 : 10))) + "px";
   };
   svg.onpointermove = svg.onpointerdown = mueve;
   svg.onpointerleave = () => { cruz.setAttribute("hidden", ""); tip.hidden = true; };
 }
-const bloqueGrafico = (series, x, xs) => `<figure class="graf">${series.length > 1 ? `<figcaption>${series.map((s, k) => `<span><i class="s${k}"></i>${esc(s.n)}</span>`).join("")}</figcaption>` : `<figcaption>${esc(series[0].n)}</figcaption>`}<div class="lienzo"></div>
-  <details><summary>Ver los datos en tabla</summary><div class="scroll"><table><thead><tr><th>${esc(x)}</th>${series.map(s => `<th>${esc(s.n)}</th>`).join("")}</tr></thead><tbody>${series[0].p.map((_, i) => `<tr><td>${esc(xs ? xs[i] : i)}</td>${series.map(s => `<td>${dinero(s.p[i] ?? 0)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details></figure>`;
+const bloqueGrafico = (series, x, xs, fmt = dinero) => `<figure class="graf">${series.length > 1 ? `<figcaption>${series.map((s, k) => `<span><i class="s${k}"></i>${esc(s.n)}</span>`).join("")}</figcaption>` : `<figcaption>${esc(series[0].n)}</figcaption>`}<div class="lienzo"></div>
+  <details><summary>Ver los datos en tabla</summary><div class="scroll"><table><thead><tr><th>${esc(x)}</th>${series.map(s => `<th>${esc(s.n)}</th>`).join("")}</tr></thead><tbody>${series[0].p.map((_, i) => `<tr><td>${esc(xs ? xs[i] : i)}</td>${series.map(s => `<td>${fmt(s.p[i] ?? 0)}</td>`).join("")}</tr>`).join("")}</tbody></table></div></details></figure>`;

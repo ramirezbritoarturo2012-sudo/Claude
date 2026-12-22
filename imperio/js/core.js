@@ -1,6 +1,7 @@
 // Utilidades, fechas, guardado y acceso a Claude
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const V = {};                                                // vistas
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 
 // Fechas siempre en hora local, como AAAA-MM-DD
@@ -12,16 +13,20 @@ const difDias = (a, b) => Math.round((aFecha(b) - aFecha(a)) / 864e5);
 const fechaLarga = s => aFecha(s).toLocaleDateString("es", { weekday: "long", day: "numeric", month: "long" });
 const fechaCorta = s => aFecha(s).toLocaleDateString("es", { day: "numeric", month: "short", year: "numeric" });
 
+// Todo se escribe como 1.234,5. Donde se usa 1,234.5, un observador cambia el texto visible (nunca lo que se escribe en un campo)
+const PUNTO = ["EUR", "COP", "ARS", "CLP", "UYU", "PYG", "BOB", "CRC", "VES"];
+const formato = t => PUNTO.includes(Store.uno("perfil", "yo").mon) ? t : t.replace(/\d{1,3}(?:\.\d{3})+(?:,\d+)?(?![\d])|\d+,\d{1,2}(?!\d)/g, x => x.replace(/[.,]/g, c => c === "." ? "," : "."));
 const num = (n, dec = 0) => Number(n).toLocaleString("es", { maximumFractionDigits: dec, useGrouping: "always" });
 const dinero = n => {
   const abs = Math.abs(n), dec = abs < 100 && abs % 1 > 0.004 ? 2 : 0;
-  const mon = Store.uno("perfil", "yo").mon || "USD", v = abs.toLocaleString("es", { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: "always" });
+  const mon = Store.uno("perfil", "yo").mon || "MXN", v = abs.toLocaleString("es", { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: "always" });
   const sim = new Intl.NumberFormat("es", { style: "currency", currency: mon, currencyDisplay: "narrowSymbol" }).formatToParts(0).find(p => p.type === "currency").value;
   return (n < 0 && Number(abs.toFixed(dec)) ? "−" : "") + (mon === "EUR" ? `${v} €` : `${sim}${sim.length > 1 ? " " : ""}${v}`);
 };
-// Acepta 1234,5 · 1.234,5 · 1234.5
+// Acepta 1234,5 · 1.234,5 · 1234.5 · 1,234.5
 const leerNum = v => {
   let s = String(v).trim().replace(/[^\d.,-]/g, "");
+  if (/^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(s)) s = s.replace(/,/g, "");
   if (s.includes(",")) s = s.replace(/\./g, "").replace(",", ".");
   else if (/^-?\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, "");
   return s === "" ? NaN : Number(s);
@@ -50,7 +55,7 @@ function md(t) {
 
 /* Guardado. Cada lista es privada de la persona: data/users/<id>/lists/<lista>.
    Lo que se ve = lo guardado en el servidor + los cambios pendientes de enviar. */
-const LISTAS = ["perfil", "les", "dias", "movs", "activos", "hist", "metas", "decisiones", "habitos", "historias", "noticias", "ramas", "ruta", "chat"];
+const LISTAS = ["perfil", "les", "dias", "movs", "activos", "hist", "metas", "decisiones", "habitos", "historias", "noticias", "ramas", "ruta", "chat", "exp", "plan", "sim", "deseos"];
 const Store = {
   serv: Object.fromEntries(LISTAS.map(l => [l, {}])), lista: {}, pend: [], db: null, base: "", estado: "cargando", alCambiar: () => {},
   todo(l) {

@@ -1,0 +1,239 @@
+{
+ "id": "2026-12-22",
+ "hora": "Escrita el 22 de diciembre a mediodía de Nueva York, con la bolsa abierta",
+ "historia": {
+  "t": "El primer billón: cómo una persona ganó y perdió fortunas enteras en un solo año",
+  "b": "En junio Elon Musk se convirtió en la primera persona con más de un billón de dólares. En julio ya había perdido 750.000 millones. Su año explica mejor que ningún curso qué es, de verdad, la riqueza.",
+  "foto": "musk",
+  "cap": [
+   [
+    "De 176 millones al borde de la quiebra",
+    "Musk nació en Pretoria, en una familia con dinero, y emigró a Canadá en 1989. Vendió su primera empresa en 1999 y en 2002, cuando eBay compró PayPal, recibió unos 176 millones de dólares. Metió 100 en SpaceX y después invirtió en Tesla. Los tres primeros cohetes Falcon 1 fallaron y estuvo a punto de quedarse sin nada. El cuarto, en 2008, llegó a órbita, y ese mismo año la NASA le dio un contrato de 1.600 millones."
+   ],
+   [
+    "Rico en papeles, corto de efectivo",
+    "A comienzos de 2020 su fortuna rondaba los 27.000 millones. Ese mismo año sumó otros 150.000 porque subieron las acciones de Tesla, de la que tenía cerca del 20 %. No cobraba sueldo: su pago dependía de que la empresa cumpliera metas. Antes de vender acciones en 2021 él mismo se describía como «pobre en efectivo». En 2012, su primer año en la lista de Forbes, tenía 2.000 millones. Tener un patrimonio enorme y tener dinero para gastar son cosas distintas."
+   ],
+   [
+    "El día del billón",
+    "El 12 de junio de 2026 SpaceX salió a bolsa. Musk tiene alrededor del 48 % de la empresa. Al ponerle precio público a ese pedazo, su fortuna pasó del billón de dólares, un uno seguido de doce ceros. Nadie había llegado antes. En la semana siguiente tocó 1,45 billones."
+   ],
+   [
+    "La mayor pérdida de la historia",
+    "Las acciones de SpaceX cayeron con fuerza. A finales de julio su patrimonio era 750.000 millones menor. No robaron nada ni cerró ninguna fábrica: cambió el precio que otros estaban dispuestos a pagar. En octubre volvió a superar el billón y el 16 de diciembre Bloomberg lo situaba en unos 914.000 millones."
+   ],
+   [
+    "Lo que discute el mundo",
+    "Su paquete de pago en Tesla fue anulado por una jueza en 2024 y restaurado por el Tribunal Supremo de Delaware en diciembre de 2025. Su fundación ha recibido críticas por donar menos de lo exigido y por dar dinero a organizaciones cercanas a él. También es el mayor donante político de la campaña de 2024 en Estados Unidos. Cuanta más riqueza se concentra en una persona, más pesan sus decisiones sobre todos los demás."
+   ],
+   [
+    "Qué te llevas tú",
+    "Las fortunas gigantes casi nunca salen de un sueldo: salen de ser dueño de una parte de algo que crece. La misma propiedad que multiplica también cae. Por eso el plan de esta app separa tres dineros: el que gastas, el que te protege y el que arriesgas. Musk puede perder 750.000 millones y seguir comiendo. Tú necesitas un colchón antes de jugar con el tercero."
+   ]
+  ],
+  "cif": [
+   [
+    "1,45 billones",
+    "máximo de su fortuna, en junio"
+   ],
+   [
+    "−750.000 millones",
+    "lo que bajó hasta finales de julio"
+   ],
+   [
+    "48 %",
+    "su parte de SpaceX"
+   ]
+  ],
+  "fu": [
+   [
+    "Wikipedia: Wealth of Elon Musk",
+    "https://en.wikipedia.org/wiki/Wealth_of_Elon_Musk"
+   ],
+   [
+    "Wikipedia: Elon Musk",
+    "https://en.wikipedia.org/wiki/Elon_Musk"
+   ],
+   [
+    "Bloomberg Billionaires Index",
+    "https://www.bloomberg.com/billionaires/"
+   ]
+  ]
+ },
+ "ind": [
+  [
+   "S&P 500",
+   "7.281,56",
+   -0.92
+  ],
+  [
+   "Nasdaq",
+   "24.578,14",
+   -1.76
+  ],
+  [
+   "Dow Jones",
+   "49.602,57",
+   -0.4
+  ],
+  [
+   "VIX, el miedo",
+   "18,09",
+   6.42
+  ],
+  [
+   "Bono a 10 años",
+   "5,01 %",
+   -0.06
+  ],
+  [
+   "Oro, la onza",
+   "3.606,90",
+   -0.8
+  ],
+  [
+   "Petróleo WTI",
+   "84,33",
+   3.26
+  ]
+ ],
+ "ifu": [
+  "Yahoo Finance, 12:36 en Nueva York",
+  "https://finance.yahoo.com/news/stock-market-news-dec-22-105700499.html"
+ ],
+ "not": [
+  {
+   "s": "Mercados",
+   "t": "Nvidia arrastra a la bolsa tras una ley sobre la venta de chips",
+   "x": "El Congreso de Estados Unidos aprobó una ley que limita la exportación de chips de inteligencia artificial. Nvidia cae cerca del 5 % y con ella AMD, Intel y TSMC. El Nasdaq pierde alrededor del 1,8 %.",
+   "m": "Una sola ley puede mover a la empresa más de moda del mundo en una mañana. Quien tiene un fondo con cientos de empresas nota un golpe pequeño. Quien lo puso todo en una, no.",
+   "foto": "huang4",
+   "fu": [
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/news/stock-market-news-dec-22-105700499.html"
+    ]
+   ]
+  },
+  {
+   "s": "Economía",
+   "t": "La confianza de los consumidores cae como no caía desde 2020",
+   "x": "El índice estadounidense bajó de 102,4 a 92,2 en un mes. La inflación está en el 3,7 % y la Reserva Federal subió los tipos al 4,00–4,25 % el 9 de diciembre. El mercado cree probable otra subida en enero.",
+   "m": "Cuando suben los tipos, deber con tarjeta sale más caro y guardar en productos seguros paga algo más. Primero deudas, después todo lo demás.",
+   "foto": "fed",
+   "fu": [
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/news/stock-market-news-dec-22-105700499.html"
+    ],
+    [
+     "Análisis de la decisión de la Fed",
+     "https://xausi.com/journal/fed-decision-december-2026"
+    ]
+   ]
+  },
+  {
+   "s": "Economía",
+   "t": "El petróleo supera los 84 dólares por los ataques en Ormuz",
+   "x": "Los ataques a petroleros cerca del estrecho de Ormuz empujan el precio del crudo un 3 %. Por ese paso circula una parte enorme del petróleo del planeta.",
+   "m": "Si el petróleo se queda alto, sube el transporte y, con retraso, casi todo lo que compras. Es la forma en que una noticia lejana llega a tu mesada.",
+   "foto": "hormuz",
+   "fu": [
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/news/stock-market-news-dec-22-105700499.html"
+    ]
+   ]
+  },
+  {
+   "s": "Empresas",
+   "t": "Anthropic entra en el Nasdaq-100 y baja dos días seguidos",
+   "x": "La empresa salió a bolsa a 83 dólares en noviembre, cerró a 155,07 el viernes y hoy ronda los 136. Entró en el índice el lunes. SpaceX también cayó el día que entró, en julio.",
+   "m": "Comprar algo porque «los fondos van a tener que comprarlo» es llegar tarde: el precio ya lo sabía. Nota de honestidad: Claude, que escribe esta edición, es de Anthropic.",
+   "foto": "amodei",
+   "fu": [
+    [
+     "Value Add VC",
+     "https://valueaddvc.com/pulse/anthropic-2-trillion-market-cap-nasdaq-100-december-21-2026"
+    ],
+    [
+     "Devdiscourse",
+     "https://www.devdiscourse.com/article/international/4016266-anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride"
+    ]
+   ]
+  },
+  {
+   "s": "Empresas",
+   "t": "Imperial Brands dice que no a 28.800 millones de libras",
+   "x": "La tabaquera rechazó por tercera vez la oferta de Altria y Japan Tobacco, de 38 libras por acción, porque cree que vale más. El plazo para una oferta firme vence el 24 de diciembre a las cinco de la tarde.",
+   "m": "Decir que no es una herramienta de negociación. Funciona cuando tienes alternativas y conoces tu valor, también al cobrar por tu trabajo.",
+   "foto": "imperial",
+   "fu": [
+    [
+     "ITV News",
+     "https://www.itv.com/news/2026-12-17/imperial-brands-rejects-288bn-takeover-by-marlboro-maker-and-japan-tobacco"
+    ],
+    [
+     "AJ Bell",
+     "https://www.ajbell.co.uk/news/articles/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan"
+    ]
+   ]
+  },
+  {
+   "s": "Fortunas",
+   "t": "Carlos Slim separa una empresa y la pone a cotizar en México",
+   "x": "INCA, que agrupa inversiones que estaban dentro de Inbursa, empezó a cotizar el 14 de diciembre a 17,83 pesos. Vale unos 1.800 millones de dólares. Ese día las acciones de Inbursa subieron un 4,2 % a media jornada.",
+   "m": "A veces dos negocios mezclados valen menos que separados, porque nadie entiende bien el conjunto. Si tienes dos proyectos, lleva dos cuentas.",
+   "foto": "slim",
+   "fu": [
+    [
+     "Billionaires.Africa",
+     "https://www.billionaires.africa/2026/12/14/mexican-billionaire-carlos-slim-lists-new-1-8-billion-investment-company-in-mexico/"
+    ]
+   ]
+  },
+  {
+   "s": "Trading",
+   "t": "Qué pasa con quien intenta vivir de comprar y vender cada día",
+   "x": "Investigadores siguieron a todas las personas que empezaron a hacer trading diario de futuros en Brasil entre 2013 y 2015. De quienes insistieron más de 300 días, el 97 % perdió dinero. Solo el 1,1 % ganó más que el salario mínimo.",
+   "m": "No es una noticia de hoy, es la que nadie te cuenta cuando te venden un curso. Practica aquí con dinero ficticio y guarda el real para tu plan.",
+   "foto": "bolsa",
+   "fu": [
+    [
+     "Chague, De-Losso y Giovannetti",
+     "https://econpapers.repec.org/RePEc:spa:wpaper:2019wpecon47"
+    ]
+   ]
+  },
+  {
+   "s": "Cripto",
+   "t": "Bitcoin vale la mitad que hace un año",
+   "x": "Ronda los 45.000 dólares. A finales de diciembre de 2025 costaba unos 88.000.",
+   "m": "Quien metió dinero que necesitaba tuvo que vender con pérdida. Si algún día compras, que sea una parte pequeña que puedas ver caer a cero.",
+   "foto": "btc",
+   "fu": [
+    [
+     "CoinGecko",
+     "https://www.coingecko.com/en/coins/bitcoin"
+    ]
+   ]
+  },
+  {
+   "s": "América Latina",
+   "t": "La economía dominicana crece un 5,4 % en octubre",
+   "x": "El Banco Central dominicano mantuvo su tasa en el 5,50 %. La inflación fue del 5,14 % en octubre, y el crecimiento acumulado del año llega al 4,7 %.",
+   "m": "Con una inflación del 5 %, 100 pesos guardados debajo del colchón compran como 95 al cabo de un año. El ahorro necesita al menos empatar.",
+   "foto": "sd",
+   "fu": [
+    [
+     "El Día",
+     "https://eldigital.com.do/banco-central-mantiene-su-tasa-de-politica-monetaria-en-5-50-anual-6/"
+    ]
+   ]
+  }
+ ],
+ "nuevo": {
+  "t": "Capitalización bursátil",
+  "x": "Es el precio de una acción multiplicado por todas las acciones que existen. Una acción de 136 dólares puede pertenecer a una empresa mucho mayor que otra de 1.500. Hoy Mercado Libre cuesta unos 1.513 dólares por acción y vale 77.000 millones. Apple cuesta 341 y vale casi 5 billones."
+ }
+}
